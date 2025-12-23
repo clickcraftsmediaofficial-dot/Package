@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<!-- saved from url=(0105)file:///C:/Users/shara/Desktop/HyCS/ClickCraftsMedia/Company%20Details/Brouchre/clickcrafts-proposal.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Crafts Media - Digital Marketing Proposal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .page {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .cover-page {
+            background: linear-gradient(135deg, #2557c7 0%, #e63946 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cover-page::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+        }
+        
+        .cover-page::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -15%;
+            width: 500px;
+            height: 500px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 50%;
+        }
+        
+        .cover-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .brand-name {
+            font-size: 72px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        
+        .tagline {
+            font-size: 28px;
+            font-weight: 300;
+            margin-bottom: 60px;
+            opacity: 0.95;
+        }
+        
+        .proposal-title {
+            font-size: 48px;
+            font-weight: 600;
+            margin-bottom: 40px;
+            padding: 30px 50px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .client-info {
+            margin-top: 40px;
+            font-size: 20px;
+        }
+        
+        .presented-by {
+            margin-top: 80px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        
+        .section {
+            padding: 80px 60px;
+            page-break-inside: avoid;
+        }
+        
+        .section-alt {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .section-title {
+            font-size: 42px;
+            font-weight: 700;
+            color: #2557c7;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .section-subtitle {
+            font-size: 24px;
+            color: #2557c7;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .overview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .overview-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-top: 5px solid #e63946;
+        }
+        
+        .overview-card h3 {
+            font-size: 26px;
+            color: #2557c7;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .overview-card p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .value-card {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #2557c7 0%, #e63946 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin: 0 auto 20px;
+        }
+        
+        .value-card h4 {
+            font-size: 20px;
+            color: #2557c7;
+            margin-bottom: 15px;
+        }
+        
+        .value-card p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .about-content {
+            font-size: 17px;
+            line-height: 1.9;
+            color: #444;
+            margin-bottom: 30px;
+        }
+        
+        .highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .highlight-item {
+            background: linear-gradient(135deg, #2557c715 0%, #e6394615 100%);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+        }
+        
+        .highlight-item h4 {
+            font-size: 18px;
+            color: #2557c7;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .highlight-item p {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .services-grid {
+            display: grid;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-left: 5px solid #e63946;
+        }
+        
+        .service-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #2557c7 0%, #e63946 100%);
+            color: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-right: 20px;
+        }
+        
+        .service-card h3 {
+            font-size: 24px;
+            color: #2557c7;
+            font-weight: 600;
+        }
+        
+        .service-description {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .service-includes {
+            margin-top: 20px;
+        }
+        
+        .service-includes h4 {
+            font-size: 18px;
+            color: #e63946;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .service-includes ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .service-includes li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+        }
+        
+        .service-includes li:last-child {
+            border-bottom: none;
+        }
+        
+        .service-includes li::before {
+            content: '✓';
+            color: #2557c7;
+            font-weight: bold;
+            margin-right: 12px;
+            font-size: 18px;
+        }
+        
+        .pricing-section {
+            background: linear-gradient(135deg, #2557c7 0%, #e63946 100%);
+            color: white;
+            padding: 80px 60px;
+        }
+        
+        .pricing-section .section-title {
+            color: white;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+            max-width: 1400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .pricing-card {
+            background: white;
+            color: #333;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-card.featured {
+            border: 3px solid #ffd700;
+            transform: scale(1.05);
+        }
+        
+        .plan-name {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2557c7;
+            margin-bottom: 25px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        
+        .pricing-card.featured .plan-name {
+            color: #e63946;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e9ecef;
+            display: flex;
+            align-items: flex-start;
+            font-size: 13px;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            color: #2557c7;
+            font-weight: bold;
+            margin-right: 8px;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+        
+        .feature-label {
+            font-weight: 600;
+            color: #2557c7;
+            margin-right: 5px;
+            font-size: 13px;
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 80px 60px;
+            text-align: center;
+        }
+        
+        .contact-section .section-title {
+            color: white;
+            margin-bottom: 50px;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .contact-item {
+            background: rgba(255,255,255,0.1);
+            padding: 35px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin: 0 auto 20px;
+        }
+        
+        .contact-item h4 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .contact-item p {
+            font-size: 16px;
+            opacity: 0.95;
+            word-break: break-word;
+        }
+        
+        .social-links {
+            margin-top: 50px;
+        }
+        
+        .social-links h4 {
+            font-size: 22px;
+            margin-bottom: 25px;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .social-icon:hover {
+            background: rgba(255,255,255,0.3);
+            transform: scale(1.1);
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .page {
+                box-shadow: none;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .brand-name {
+                font-size: 48px;
+            }
+            .tagline {
+                font-size: 20px;
+            }
+            .proposal-title {
+                font-size: 32px;
+                padding: 20px 30px;
+            }
+            .section {
+                padding: 50px 30px;
+            }
+            .section-title {
+                font-size: 32px;
+            }
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 1200px) {
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 40px 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2557c7 0%, #e63946 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .logo-text {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .tagline {
+            font-size: 20px;
+            font-weight: 300;
+            opacity: 0.95;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .header p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+        
+        .pricing-section {
+            padding: 60px 40px;
+        }
+        
+        .section-intro {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-intro h2 {
+            font-size: 36px;
+            color: #2557c7;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .section-intro p {
+            font-size: 18px;
+            color: #666;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .pricing-card {
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 15px;
+            padding: 35px 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .pricing-card.featured {
+            border: 3px solid #ffc107;
+            background: linear-gradient(135deg, #fff9e6 0%, #ffffff 100%);
+            transform: scale(1.05);
+        }
+        
+        .pricing-card.featured:hover {
+            transform: scale(1.05) translateY(-10px);
+        }
+        
+        .featured-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+            color: white;
+            padding: 8px 25px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(255,193,7,0.4);
+        }
+        
+        .plan-name {
+            font-size: 32px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .pricing-card:nth-child(1) .plan-name {
+            color: #6c757d;
+        }
+        
+        .pricing-card:nth-child(2) .plan-name {
+            color: #ffc107;
+        }
+        
+        .pricing-card:nth-child(3) .plan-name {
+            color: #2557c7;
+        }
+        
+        .plan-subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+        
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent 0%, #2557c7 50%, transparent 100%);
+            margin-bottom: 25px;
+        }
+        
+        .pricing-card.featured .divider {
+            background: linear-gradient(90deg, transparent 0%, #ffc107 50%, transparent 100%);
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-item {
+            padding: 14px 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            align-items: flex-start;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .feature-item:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-item::before {
+            content: '✓';
+            color: #2557c7;
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+        
+        .pricing-card.featured .feature-item::before {
+            color: #ffc107;
+        }
+        
+        .feature-label {
+            font-weight: 700;
+            color: #2557c7;
+            margin-right: 6px;
+        }
+        
+        .pricing-card.featured .feature-label {
+            color: #e63946;
+        }
+        
+        .feature-value {
+            color: #555;
+        }
+        
+        .feature-included {
+            color: #28a745;
+            font-weight: 600;
+        }
+        
+        .feature-not-included {
+            color: #dc3545;
+            font-weight: 600;
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+        
+        .contact-title {
+            font-size: 32px;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .contact-item {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .contact-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+        
+        .contact-item h4 {
+            font-size: 16px;
+            margin-bottom: 8px;
+            font-weight: 600;
+            opacity: 0.9;
+        }
+        
+        .contact-item p {
+            font-size: 15px;
+            opacity: 0.95;
+            word-break: break-word;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .contact-section {
+                page-break-before: always;
+            }
+        }
+        
+        @media (max-width: 1200px) {
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+            .pricing-card.featured:hover {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 20px;
+            }
+            .logo-text {
+                font-size: 32px;
+            }
+            .header h1 {
+                font-size: 28px;
+            }
+            .pricing-section {
+                padding: 40px 20px;
+            }
+            .section-intro h2 {
+                font-size: 28px;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e9f2 100%);
+            padding: 30px 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2557c7 0%, #e63946 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        .header p {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        
+        .table-container {
+            padding: 40px;
+            overflow-x: auto;
+        }
+        
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .pricing-table thead {
+            background: linear-gradient(135deg, #2557c7 0%, #e63946 100%);
+            color: white;
+        }
+        
+        .pricing-table th {
+            padding: 25px 20px;
+            font-size: 24px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-right: 2px solid rgba(255,255,255,0.3);
+        }
+        
+        .pricing-table th:first-child {
+            text-align: left;
+            font-size: 18px;
+            background: #2c3e50;
+        }
+        
+        .pricing-table th:last-child {
+            border-right: none;
+        }
+        
+        .pricing-table .featured-header {
+            position: relative;
+            background: #ffc107 !important;
+            color: #2c3e50 !important;
+        }
+        
+        .pricing-table .featured-header::after {
+            content: '⭐ POPULAR ⭐';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ff9800;
+            color: white;
+            padding: 4px 15px;
+            border-radius: 15px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+        
+        .pricing-table tbody tr {
+            border-bottom: 1px solid #e9ecef;
+            transition: background 0.3s ease;
+        }
+        
+        .pricing-table tbody tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .pricing-table tbody tr:last-child {
+            border-bottom: none;
+        }
+        
+        .pricing-table td {
+            padding: 18px 20px;
+            text-align: center;
+            font-size: 15px;
+            border-right: 1px solid #e9ecef;
+        }
+        
+        .pricing-table td:first-child {
+            text-align: left;
+            font-weight: 600;
+            color: #2557c7;
+            background: #f8f9fa;
+        }
+        
+        .pricing-table td:last-child {
+            border-right: none;
+        }
+        
+        .feature-name {
+            display: block;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .included {
+            color: #28a745;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .not-included {
+            color: #dc3545;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .feature-details {
+            color: #555;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+        
+        .featured-column {
+            background: #fffef5 !important;
+        }
+        
+        .pricing-table tbody tr:nth-child(even) .featured-column {
+            background: #fffbea !important;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .pricing-table tbody tr:hover {
+                background: transparent;
+            }
+        }
+        
+        @media (max-width: 1024px) {
+            .table-container {
+                padding: 20px;
+            }
+            .pricing-table th {
+                font-size: 18px;
+                padding: 20px 15px;
+            }
+            .pricing-table td {
+                font-size: 13px;
+                padding: 15px 10px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 28px;
+            }
+            .pricing-table th {
+                font-size: 16px;
+                padding: 15px 10px;
+            }
+            .pricing-table td {
+                font-size: 12px;
+                padding: 12px 8px;
+            }
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- Cover Page -->
+        <div class="cover-page">
+            <div class="cover-content">
+                <div class="brand-name">CLICK CRAFTS</div>
+                <div class="tagline">Digital Growth Solutions</div>
+                
+                <div class="proposal-title">
+                    DIGITAL MARKETING<br>PROPOSAL
+                </div>
+                
+                <div class="client-info">
+                    <strong>Prepared For:</strong><br>
+                    [Client Name]
+                </div>
+                
+                <div class="presented-by">
+                    Presented By:<br>
+                    <strong>Click Crafts Media</strong><br>
+                    www.clickcraftsmedia.com
+                </div>
+            </div>
+        </div>
+        
+        <!-- Company Overview -->
+        <div class="section">
+            <h2 class="section-title">Company Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <h3>Who We Are</h3>
+                    <p>At Click Crafts Media, we are a dynamic digital agency built for the modern business landscape. From startups to established enterprises, we help brands accelerate their online presence through comprehensive digital marketing, creative content production, and data-driven strategies.</p>
+                </div>
+                
+                <div class="overview-card">
+                    <h3>Our Vision</h3>
+                    <p>We envision a digital ecosystem where every ambitious brand—regardless of size—has access to world-class marketing tools, creative talent, and strategic insights to compete and thrive in the digital age.</p>
+                </div>
+                
+                <div class="overview-card">
+                    <h3>Our Mission</h3>
+                    <p>We commit to delivering measurable growth by combining creativity, precision marketing, and data intelligence. Our goal is to help clients scale with clarity, confidence, and consistent results.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Core Values -->
+        <div class="section section-alt">
+            <h2 class="section-title">Core Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <h4>Results-Driven</h4>
+                    <p>We focus on delivering measurable outcomes that directly impact your business goals, from lead generation to revenue growth.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">💡</div>
+                    <h4>Innovation</h4>
+                    <p>We embrace creativity and innovation, continuously improving our strategies, campaigns, and services to stay ahead of digital trends.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h4>Partnership</h4>
+                    <p>We work as an extension of your team, fully invested in your success, challenges, and long-term growth trajectory.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">📊</div>
+                    <h4>Transparency</h4>
+                    <p>We provide clear reporting, honest communication, and full visibility into campaign performance and marketing spend.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- About Us -->
+        <div class="section">
+            <h2 class="section-title">About Click Crafts Media</h2>
+            <div class="about-content">
+                <p>At Click Crafts Media, we are not just another digital agency — we're your strategic partner in building a digitally empowered future. Founded with a vision to bridge the gap between technology, creativity, and business success, we specialize in delivering result-oriented digital marketing, content creation, and tech-driven solutions that scale with your goals.</p>
+                
+                <p>As digital marketers, we understand that attention is currency — and we help you earn it where it matters most. Whether you're a healthcare provider, an educational institution, an e-commerce brand, or an emerging business, our team combines data, design, content, and technology to ensure your story reaches the right audience and drives real action.</p>
+                
+                <p>From performance marketing and SEO to social media management and video production, our services are built around one simple idea — <strong>growth, but smarter</strong>.</p>
+            </div>
+            
+            <div class="highlights">
+                <div class="highlight-item">
+                    <h4>🚀 End-to-End Capabilities</h4>
+                    <p>From ideation to execution, everything happens in-house — fast, efficient, and perfectly aligned with your brand vision.</p>
+                </div>
+                
+                <div class="highlight-item">
+                    <h4>💻 Tech Meets Creativity</h4>
+                    <p>We merge the logic of technology with the magic of storytelling. From code to content, we deliver solutions that are both technically sound and visually compelling.</p>
+                </div>
+                
+                <div class="highlight-item">
+                    <h4>📈 Data-Driven Approach</h4>
+                    <p>Every campaign is backed by analytics and insights. We track, measure, and optimize continuously to maximize your ROI.</p>
+                </div>
+                
+                <div class="highlight-item">
+                    <h4>🎯 One Team, One Mission</h4>
+                    <p>We work not as vendors, but as an extension of your in-house team — fully invested in your goals and long-term success.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Services Section -->
+        <div class="section section-alt">
+            <h2 class="section-title">Our Services</h2>
+            
+            <div class="services-grid">
+                <!-- Social Media Marketing -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">📱</div>
+                        <h3>Social Media Marketing (SMM)</h3>
+                    </div>
+                    <p class="service-description">We create, manage, and optimize social media content across Facebook, Instagram, LinkedIn, Twitter, and YouTube to increase brand awareness, engagement, and follower growth.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Creative content creation (posts, reels, stories)</li>
+                            <li>Social media page management</li>
+                            <li>Paid advertising campaigns</li>
+                            <li>Community engagement</li>
+                            <li>Analytics &amp; performance reporting</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- SEO -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">🔍</div>
+                        <h3>Search Engine Optimization (SEO)</h3>
+                    </div>
+                    <p class="service-description">Our SEO strategies enhance your website's visibility on search engines, driving organic traffic by optimizing content, keywords, and technical elements to improve rankings and attract high-quality leads.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Comprehensive keyword research</li>
+                            <li>On-page SEO (titles, meta tags, content optimization)</li>
+                            <li>Off-page SEO (backlinks, guest posts)</li>
+                            <li>Local SEO for Google My Business</li>
+                            <li>Technical SEO audit &amp; fixes</li>
+                            <li>Monthly performance tracking</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- SEM/PPC -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">🎯</div>
+                        <h3>Search Engine Marketing (SEM/PPC)</h3>
+                    </div>
+                    <p class="service-description">We leverage paid advertising strategies, including Pay-Per-Click (PPC) campaigns, to achieve immediate visibility and targeted traffic on search engine results pages, maximizing your ad spend for optimal conversions.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Google Search Ads</li>
+                            <li>Display advertising campaigns</li>
+                            <li>YouTube video ads</li>
+                            <li>Retargeting/remarketing strategies</li>
+                            <li>Budget optimization &amp; ROI tracking</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Meta Ads -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">📲</div>
+                        <h3>Meta (Facebook &amp; Instagram) Advertising</h3>
+                    </div>
+                    <p class="service-description">We design and manage highly targeted advertising campaigns across Meta's platforms to reach specific demographics and interests, maximizing ad spend to generate leads, drive traffic, and increase brand awareness.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Advanced audience targeting</li>
+                            <li>Creative ad design &amp; copywriting</li>
+                            <li>A/B testing &amp; optimization</li>
+                            <li>Conversion tracking &amp; analytics</li>
+                            <li>Sales funnel strategy</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Website Design -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">💻</div>
+                        <h3>Website Design &amp; Development</h3>
+                    </div>
+                    <p class="service-description">Our team creates visually appealing and highly functional websites that are user-friendly, mobile-responsive, and optimized for performance. We focus on intuitive navigation and compelling calls to action to enhance user experience.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Custom website development (WordPress/Wix)</li>
+                            <li>UX/UI design optimization</li>
+                            <li>Speed &amp; performance optimization</li>
+                            <li>Landing page creation</li>
+                            <li>Mobile responsiveness</li>
+                            <li>E-commerce integration</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Content Marketing -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">✍️</div>
+                        <h3>Content Marketing</h3>
+                    </div>
+                    <p class="service-description">We develop and distribute valuable, relevant, and consistent content—from blog posts to videos—to attract and retain a clearly defined audience. Our strategies build authority, foster trust, and guide prospects through the customer journey.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Blog writing &amp; article creation</li>
+                            <li>Website content development</li>
+                            <li>Infographic design</li>
+                            <li>Video content planning &amp; production</li>
+                            <li>Content strategy &amp; calendar</li>
+                            <li>Lead magnet creation</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Email Marketing -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">📧</div>
+                        <h3>Email Marketing</h3>
+                    </div>
+                    <p class="service-description">We design and execute personalized email campaigns to nurture leads, engage existing customers, and drive repeat business. Our strategies focus on segmented lists, compelling subject lines, and relevant content to maximize engagement.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Campaign design &amp; scheduling</li>
+                            <li>Marketing automation flows</li>
+                            <li>Subscriber list segmentation</li>
+                            <li>Custom email templates</li>
+                            <li>A/B testing &amp; optimization</li>
+                            <li>Performance analytics</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Video Production -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">🎥</div>
+                        <h3>Video Production</h3>
+                    </div>
+                    <p class="service-description">Videos are a powerful way to tell your brand's story and engage with your audience. We create compelling, emotionally engaging video content that makes your business come to life online.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Brand story videos</li>
+                            <li>Product/service showcase videos</li>
+                            <li>Social media video content</li>
+                            <li>Testimonial videos</li>
+                            <li>Explainer videos</li>
+                            <li>Video editing &amp; post-production</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Analytics & Reporting -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">📊</div>
+                        <h3>Analytics &amp; Reporting</h3>
+                    </div>
+                    <p class="service-description">We provide transparent and in-depth performance analysis, tracking key metrics across all your digital marketing campaigns. Our regular reports offer actionable insights and guide future strategy adjustments.</p>
+                    <div class="service-includes">
+                        <h4>Services Include:</h4>
+                        <ul>
+                            <li>Monthly performance reports</li>
+                            <li>Campaign performance tracking</li>
+                            <li>Google Analytics setup &amp; monitoring</li>
+                            <li>ROI analysis &amp; recommendations</li>
+                            <li>Conversion tracking</li>
+                            <li>Strategy optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pricing Section -->
+        <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-content">
+                <div class="logo-text">CLICK CRAFTS MEDIA</div>
+                <div class="tagline">Your Clicks, Our Crafts</div>
+                <h1>Service Packages</h1>
+                <p>Choose the perfect plan to accelerate your digital growth</p>
+            </div>
+        </div>
+        
+        <!-- Pricing Section -->
+        <div class="pricing-section">
+            <div class="section-intro">
+                <h2>Our Digital Marketing Packages</h2>
+                <p>Comprehensive solutions tailored to your business needs</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Silver Package -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">Silver</h3>
+                    <p class="plan-subtitle">Perfect for Startups</p>
+                    <div class="divider"></div>
+                    <ul class="feature-list">
+                        <li class="feature-item">
+                            <span class="feature-label">SEO:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Google My Business (GMB):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Social Media Management:</span>
+                            <span class="feature-value">2 Posts/Week, 2 Reels/Month, Special Day Creatives</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Social Media Marketing (Ads):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Website:</span>
+                            <span class="feature-value">Dynamic Website (5 Pages)</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Content Marketing:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Graphic Designing:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Video Production:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">SMO (Social Media Optimization):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">SEM (Search Engine Marketing):</span>
+                            <span class="feature-not-included">Not Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Email Marketing:</span>
+                            <span class="feature-not-included">Not Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Branding Services:</span>
+                            <span class="feature-not-included">Not Included</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Gold Package (Featured) -->
+                <div class="pricing-card featured">
+                    <div class="featured-badge">⭐ Most Popular ⭐</div>
+                    <h3 class="plan-name">Gold</h3>
+                    <p class="plan-subtitle">Best for Growing Businesses</p>
+                    <div class="divider"></div>
+                    <ul class="feature-list">
+                        <li class="feature-item">
+                            <span class="feature-label">SEO:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Google My Business (GMB):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Social Media Management:</span>
+                            <span class="feature-value">4 Posts/Week, 4 Reels/Month, Special Day Creatives</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Social Media Marketing (Ads):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Website:</span>
+                            <span class="feature-value">Dynamic Website (10 Pages)</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Content Marketing:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Graphic Designing:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Video Production:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">SMO (Social Media Optimization):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">SEM (Search Engine Marketing):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Email Marketing:</span>
+                            <span class="feature-value">1 Campaign/Month</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Branding Services:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Platinum Package -->
+                <div class="pricing-card">
+                    <h3 class="plan-name">Platinum</h3>
+                    <p class="plan-subtitle">Complete Enterprise Solution</p>
+                    <div class="divider"></div>
+                    <ul class="feature-list">
+                        <li class="feature-item">
+                            <span class="feature-label">SEO:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Google My Business (GMB):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Social Media Management:</span>
+                            <span class="feature-value">7 Posts/Week, 6 Reels/Month, Special Day Creatives</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Social Media Marketing (Ads):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Website:</span>
+                            <span class="feature-value">Dynamic Website (Customized Features)</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Content Marketing:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Graphic Designing:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Video Production:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">SMO (Social Media Optimization):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">SEM (Search Engine Marketing):</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Email Marketing:</span>
+                            <span class="feature-value">2 Campaigns/Month</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="feature-label">Branding Services:</span>
+                            <span class="feature-included">Included</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h2 class="contact-title">Get Started Today!</h2>
+            <p style="font-size: 16px; margin-bottom: 30px; opacity: 0.95;">Contact us to discuss which package is right for your business</p>
+            
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <h4>Phone</h4>
+                    <p>+91 9390556795</p>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <h4>Email</h4>
+                    <p>clickcraftsmediaofficial@gmail.com</p>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">🌐</div>
+                    <h4>Website</h4>
+                    <p>www.clickcraftsmedia.com</p>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <h4>Social Media</h4>
+                    <p>@clickcraftsmedia</p>
+                </div>
+            </div>
+        </div>
+    </div></div></body></html>
